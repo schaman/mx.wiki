@@ -7,6 +7,19 @@ Campaign bundle controls how mails are sent. It knows nothing about subscribers,
 * **Campaign** is a set of messages sent to multiple recipients. They all have same subject and text.
 * **Mail** is a single message to one recepient of a campaign.
 
+Campaigns are composed with flow bundle, however campaign-related features are documented in this section.
+
+### Composing
+
+Email message usually contains two parts – plain text part and html part with formatting and images. Although both parts presence is not required by standard, most email providers treat messages containing html part only as spam.
+
+Therefore, campaign messages are using [Markdown](http://daringfireball.net/projects/markdown/) markup, which is easily rendered to both html and plain text.
+
+Campaign page contains three tabs:
+* **source** – markdown code
+* **text** – rendered to message plain text part
+* **html** – rendered to message html part
+
 ## Flow bundle
 
 Flow is a set of campaigns sent to a set of subscribers.
