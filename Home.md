@@ -31,7 +31,10 @@ Message body can contain variables brought by [Twig templating engine](http://tw
 Use this delimiter to insert a variable: `{{ ... }}`, like this: `{{ mail.id }}`
 
 Avaliable variables:
-* mail.id `why do I need this?`
+
+* mail.id
+
+> why do I need this?
 
 ### Tracking
 
@@ -39,7 +42,7 @@ Open tracking is done automatically by footer tag.
 
 Click tracking is done automatically by replacing urls.
 
-`What if I need to track external link?`
+> What if I need to track external link?
 
 ## Flow bundle
 
@@ -53,9 +56,9 @@ Being subscriber just means system has your email and you have confirmed that it
 
 Being flow member means you are receiving campaigns from that flow. It does not need any confirmation.
 
-`TODO:`
-* Flow can be **public** or **private**. If the flow is public, subscribers can opt-in, opt-out and see message archive.
-* Flow can be active or achived
+> TODO:
+> * Flow can be **public** or **private**. If the flow is public, subscribers can opt-in, opt-out and see message archive.
+> * Flow can be active or achived
 
 ### Bulks / Newsletter
 
