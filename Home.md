@@ -13,12 +13,18 @@ Campaigns are composed with flow bundle, however campaign-related features are d
 
 Email message usually contains two parts – plain text part and html part with formatting and images. Although both parts presence is not required by standard, most email providers treat messages containing html part only as spam.
 
-Therefore, campaign messages are using [Markdown](http://daringfireball.net/projects/markdown/) markup, which is easily rendered to both html and plain text.
+Therefore, campaign messages are using [Markdown](#markdown-cheatsheet), which is easily rendered to both html and plain text.
 
 Campaign page contains three tabs:
 * **source** – markdown code
 * **text** – rendered to message plain text part
 * **html** – rendered to message html part
+
+### Markdown cheatsheet
+
+* Single line breaks do not matter. To start a new paragraph, add a blank line. To insert line break inside paragraph, end a line with two or more spaces, then type return.
+
+[Full markdown syntax](http://daringfireball.net/projects/markdown/)
 
 ### Previewing
 
