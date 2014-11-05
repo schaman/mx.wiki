@@ -38,7 +38,7 @@ Use this delimiter to insert a variable: `{{ ... }}`, like this: `{{ mail.id }}`
 
 Avaliable variables:
 
-#### {{ m }}
+#### `{{m}}`
 
 Used to track clicks on iCoach. Usage:
 ```
@@ -53,11 +53,9 @@ will track link click.
 
 ### Tracking
 
-Open tracking is done automatically by footer tag.
+Open tracking is done automatically by footer tag.  A reference to `http://mx.icoach.io/open?m={{m}}` is already added to each message footer.
 
-Click tracking is done automatically by replacing urls.
-
-> What if I need to track external link?
+Click tracking is done automatically by replacing urls. Use `?m={{m}}`
 
 ## Flow bundle
 
