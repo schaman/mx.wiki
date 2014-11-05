@@ -33,6 +33,14 @@ Use this delimiter to insert a variable: `{{ ... }}`, like this: `{{ mail.id }}`
 Avaliable variables:
 * mail.id _(why do I need this?)_
 
+### Tracking
+
+Open tracking is done automatically by footer tag.
+
+Click tracking is done automatically by replacing urls.
+
+`What if I need to track external link?`
+
 ## Flow bundle
 
 Flow is a set of campaigns sent to a set of subscribers.
