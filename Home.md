@@ -31,7 +31,7 @@ Message body can contain variables brought by [Twig templating engine](http://tw
 Use this delimiter to insert a variable: `{{ ... }}`, like this: `{{ mail.id }}`
 
 Avaliable variables:
-* mail.id _(why do I need this?)_
+* mail.id `why do I need this?`
 
 ### Tracking
 
