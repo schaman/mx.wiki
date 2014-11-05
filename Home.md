@@ -17,8 +17,8 @@ Therefore, campaign messages are using [Markdown](#markdown-cheatsheet), which i
 
 Campaign page contains three tabs:
 * **source** – markdown code
-* **text** – rendered to message plain text part
-* **html** – rendered to message html part
+* **preview** – rendered with markdown+templating to message html part
+* **plain text** – rendered with templating only to message plain text part
 
 ### Markdown cheatsheet
 
