@@ -57,6 +57,10 @@ Open tracking is done automatically by footer tag.  A reference to `http://mx.ic
 
 Click tracking is done automatically by replacing urls. Use `?m={{m}}`
 
+If customer clicks/opens once again, a new click/open date is assigned
+
+> Is that okay?
+
 ## Flow bundle
 
 Flow is a set of campaigns sent to a set of subscribers.
