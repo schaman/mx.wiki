@@ -24,6 +24,15 @@ Campaign page contains three tabs:
 
 Message is previewed in the result-closest manner possible. Thus, the mail to message author himself is created inside a campaign, and this mail is rendered to show a preview. Consider this when seeing stats – it has one extra message for message author.
 
+### Templating
+
+Message body can contain variables brought by [Twig templating engine](http://twig.sensiolabs.org/).
+
+Use this delimiter to insert a variable: `{{ ... }}`, like this: `{{ mail.id }}`
+
+Avaliable variables:
+* mail.id _(why do I need this?)_
+
 ## Flow bundle
 
 Flow is a set of campaigns sent to a set of subscribers.
