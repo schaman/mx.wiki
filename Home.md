@@ -38,9 +38,18 @@ Use this delimiter to insert a variable: `{{ ... }}`, like this: `{{ mail.id }}`
 
 Avaliable variables:
 
-* mail.id
+#### {{ m }}
 
-> why do I need this?
+Used to track clicks on iCoach. Usage:
+```
+http://icoach.io/author/nickvorobiov/webinar/prolyubov?m={{m}}
+```
+will track link click.
+
+> TODO:  
+> filter | m  
+> add ?m parameter and shorten url  
+> preview-safe
 
 ### Tracking
 
