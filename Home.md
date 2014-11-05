@@ -1,0 +1,36 @@
+# MailEx is a bulk mailing system
+
+## Campaign bundle
+
+Campaign bundle controls how mails are sent. It knows nothing about subscribers, confirmations, groups and so on. You create a campaign, fill it with mails (create a mail for each recipient in campaign), and tell it to send itself. It makes sure your mails are sent, and receives callbacks to mark mails with statuses – sent, delivered, open, click and unsub.
+
+* **Campaign** is a set of messages sent to multiple recipients. They all have same subject and text.
+* **Mail** is a single message to one recepient of a campaign.
+
+## Flow bundle
+
+Flow is a set of campaigns sent to a set of subscribers.
+
+### Members
+
+Flow defines a set of subscribers as it's **members**.
+
+Being subscriber just means system has your email and you have confirmed that it's yours. Subscribing implies email confirmation.
+
+Being flow member means you are receiving campaigns from that flow. It does not need any confirmation.
+
+`TODO:`
+* Flow can be **public** or **private**. If the flow is public, subscribers can opt-in, opt-out and see message archive.
+* Flow can be active or achived
+
+### Bulks / Newsletter
+
+Bulk is a **date based** campaigns belonging to a flow.
+
+Bulks are useful for date-based (newsletter) sending, like daily newspaper or monthly magazine. Every subscriber gets the same message at the same time. In January everyone gets January newsletter.
+
+### Shots / Chain
+
+Shot is a **subscription time based** campaigns belonging to a flow. It has no sending date, but defines a sending delay from the moment of subscription.
+
+Shots are useful for subscription-date-based (chained) sending. Subscriber gets a chain of messages after subscription. If I subscribe 01 Nov, I get first message on 01 Nov, second on 02 Nov and so on. If I subscribe on 15 Dec, I get first message on 15 Dec, second on 16 Dec and so on. Each shot defines how long it should wait before sending.
