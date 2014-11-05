@@ -20,6 +20,10 @@ Campaign page contains three tabs:
 * **text** – rendered to message plain text part
 * **html** – rendered to message html part
 
+### Previewing
+
+Message is previewed in the result-closest manner possible. Thus, the mail to message author himself is created inside a campaign, and this mail is rendered to show a preview. Consider this when seeing stats – it has one extra message for message author.
+
 ## Flow bundle
 
 Flow is a set of campaigns sent to a set of subscribers.
