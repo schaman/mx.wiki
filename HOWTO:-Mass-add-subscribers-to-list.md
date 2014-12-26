@@ -1,4 +1,4 @@
-* Open Subscribers and use filter to select subscribers you wish to add to a list. E.g. (500 of added but neither confirmed nor deleted and not members of any list)[http://mx.icoach.io/admin/subscriber/?q=list%3Anone+confirmed%3Afalse+deleted%3Afalse+limit%3A500]
+* Open Subscribers and use filter to select subscribers you wish to add to a list. E.g. [500 of added but neither confirmed nor deleted and not members of any list](http://mx.icoach.io/admin/subscriber/?q=list%3Anone+confirmed%3Afalse+deleted%3Afalse+limit%3A500)
 * Click "Export Subscriber IDs" on the bottom of the page and copy IDs to clipboard
 * Open the list you wish to add these subscribers to, and click "Add Subscribers"
 * Paste IDs list to textarea and click "Add"
