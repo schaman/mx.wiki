@@ -2,5 +2,5 @@
 * Click "Export Subscriber IDs" on the bottom of the page and copy IDs to clipboard
 * Open the list you wish to add these subscribers to, and click "Add Subscribers"
 * Paste IDs list to textarea and click "Add"
-* You'll be prompted "Add 500 of 500 posted subscribers to Base list?" where `500 of 500` are the count of members to be added to the list and total amount of IDs posted. If first number is less than second, it means some of these subscribers are already in the selected list. Also, you can review the list of subscribers being added in a table below confirmation prompt.
+* You'll be prompted "Add **500** of **500** posted subscribers to **YourList** list?" where **500 of 500** are the count of members to be added to the list and total amount of IDs posted. If first number is less than second, it means some of these subscribers are already in the selected list. Also, you can review the list of subscribers being added in a table below confirmation prompt.
 * Click "Yes" and selected subscribers will be added to a list.
