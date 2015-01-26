@@ -4,3 +4,5 @@
 * Paste IDs list to textarea and click "Add"
 * You'll be prompted "Add **500** of **500** posted subscribers to **YourList** list?" where **500 of 500** are the count of members to be added to the list and total amount of IDs posted. If first number is less than second, it means some of these subscribers are already in the selected list. Also, you can review the list of subscribers being added in a table below confirmation prompt.
 * Click "Yes" and selected subscribers will be added to a list.
+
+Чтобы рассылка ушла, подписчик должен подтвердить подписку на рассылку. Чтобы активировать подписку вручную, нужно ввести в поиске по подписчикам выборку подписчиков из списка на рассылку list:12 limit:1000. И внизу нажать на ссылку Activate Selected Subscribers. Затем нажать Yes.
