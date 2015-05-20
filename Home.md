@@ -51,6 +51,26 @@ will track link click.
 > add ?m parameter and shorten url  
 > preview-safe
 
+#### `{{to_name}}`
+
+Recipient name. Usage:
+```
+Dear {{to_name}},
+```
+
+#### `{{to_email}}`
+
+Recipient email
+
+#### `{{unsubscribe_url}}`
+
+Unsubscribe URL
+
+Usage:
+```
+[Click here to unsubscribe {{to_email}} from this mailing list]({{unsubscribe_url}}),
+```
+
 ### Tracking
 
 Open tracking is done automatically by footer tag.  A reference to `http://mx.icoach.io/open?m={{m}}` is already added to each message footer.
